@@ -1,0 +1,22 @@
+# Ruff configuration
+line-length = 100
+select = ["E", "F", "I", "UP", "B", "SIM", "RET", "TID", "PLY", "PT"]
+ignore = [
+  # Allow unused imports in package __init__ files if needed
+  "F401",
+]
+
+# Exclude common non-source directories
+exclude = [
+  ".venv",
+  "__pycache__",
+  "build",
+  "dist",
+]
+
+[format]
+# Use Ruff's formatter (optional; run `ruff format .`)
+quote-style = "double"
+indent-style = "space"
+line-ending = "auto"
+
